@@ -1,0 +1,5 @@
+{
+  "name": "Poisoned Fruit Game",
+  "description": "A multiplayer-style game where players pick fruits from a grid, trying to avoid the poisoned ones. Each round, the number of poisoned fruits increases. The player with the highest score at the end wins.",
+  "requestFramePermissions": []
+}
